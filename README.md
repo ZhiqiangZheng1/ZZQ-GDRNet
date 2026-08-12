@@ -1,2 +1,6 @@
 # ZZQ-GDRNet
-Code repository for ZZQ-GDRNet. Source code and documentation will be released soon.
+
+This repository will host the source code and documentation for **ZZQ-GDRNet**.
+
+> **Status:** The source code and documentation are being prepared and will be released soon.
+
